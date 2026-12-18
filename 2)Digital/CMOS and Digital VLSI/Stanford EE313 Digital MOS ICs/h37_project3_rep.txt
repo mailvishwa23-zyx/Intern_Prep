@@ -1,0 +1,265 @@
+Project Report EE313, Winter 2003/04
+
+Names:
+
+Design Objective:
+
+
+1. Overall Results:
+
+Delay:  
+	Address rise -> WL rise ____________
+	
+	WL rise -> Data Out ___________
+
+
+Min Cycle Time: 
+
+
+Energy delay product:
+
+
+What constrained the minimum cycle time?  
+
+
+Which phase was critical (doing the read acess, precharge, etc)?
+
+
+Power @ 100MHz:
+	Decoder: 	Gates:___________	Clk:____________
+
+	Memory Core: 	Gates:___________	Clk:____________
+
+	Sense Ckt: 	Gates:___________	Clk:____________
+
+	Total:		Gates:___________	Clk:____________
+
+
+
+2. Clocking: Overall Timing Diagram of major clocks and their relationship
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+3. Design  
+
+(a) Decoder:
+What was the basic approach you took?(static, dynamic, pulse, PreQ, PostQ ...)
+and how did this help achieve your design objective.
+
+
+
+Please provide the schematics of gates (new and non-obvious) used.  What are 
+their logical efforts?  If you are using pulses, please explain how
+the pulses were generated, and what you did to ensure your pulses were
+not too short or too long.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Please draw a diagram of the critical path using gates.  Please include sizes 
+and any branching factors.  Also include the length of the wires and
+their associated loads.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+What type of clocking did you use in your design?  Did you need to generate 
+your own clocks?  If so, how did you do it?
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+(b) Memory Core
+How did you organize your memory core? (Did you implement any column Mux, 
+hierarchical bitline or wordlines?)
+
+
+
+If so what were the block sizes?
+How many rows? ___________
+
+How many columns? ___________
+
+What type of bitline load did you use? (static or dynamic)
+
+
+
+What clocking issues did you have to deal with?  Did you need to generate any
+new clock signals?  How did you do it?
+
+
+
+
+
+
+
+
+
+Where is most of the power consumed in the memory core?  (clock(s), memory cells, sense amplifiers)
+
+
+
+(c) Sense Ckt:
+What type of design did you use for your sense ckt?  Please provide schematic 
+with sizes.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+What was the magnitude of the differential input when you turned your sense amp
+on (for clocked SA only)?
+
+
+
+How did you size your sense amplifiers?  Did you have some hand analysis,
+or did you just use HSPICE and iterate.  Please explain the methods you used.
+
+
+
+
+
+
+
+
+What types of clocking issues did you have to deal with?  Show timing chain if
+used.  Please explain any timing margins you incorporated into your design.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+4.Appendix
+If there are any additional circuit designs, other issues that need 
+explanation, or if you simply didn't have enough space, then please include 
+them here with concise explanations.  We would also like you to include any
+plots (legible and color coded) and schematics that we can refer to if 
+there are any questions concerning your results reported.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
