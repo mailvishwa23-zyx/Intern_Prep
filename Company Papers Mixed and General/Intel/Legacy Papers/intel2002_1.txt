@@ -1,0 +1,214 @@
+Venki I think u can interpret what does content of the following mail 
+sent by my friend from roorkee mean:
+
+
+details abt the paper r as follows.
+
+apti questions which i remember. not in order
+
+1) series 5, 25, 64, ... ans i dont remem. the series is a difference series. (1st question)
+
+2) pick odd out 64-54-42-31-20. ans 54 becoz it is not the mean of 64 and 42. (this was the last question)
+
+3) pick odd out among five figures. the answer is (D) pentagon becoz it has 3 lines inside it instead of 2. { 5/2 = 2 (int division) }
+
+4) peter( say A) has 1 more than pam(say B). paul(say C) has 1 more than say D. 
+in short 
+A=B+1
+C=D+1
+A+B=C+D+10
+A+B+C+D=60
+
+how many peter(A) has? ans (B)18.
+
+5) 20 mile journey. half covered at 25 mph. at what speed the rest half should be covered to average 40 mph.
+ans 100 mph.
+
+6) no of minutes after midnight is 9 times more  than no of minutes before noon. what is the time now. ans (C) 10:48 am.
+
+7) a semicircle card of 12 inch radius . a boy is not able to stick a rect of 12 inches width and 6 inch height. is is true/false.
+
+8) 9) 10) cant remember right now will tell u later. 
+
+
+        SYS CONCEPT questions. NOT IN ORDER
+
+[1] what is zombie process. (1st question)
+a) which is adopted by init process
+b) whose parent has terminated 
+c) which terminates bfore its parent and parent has not called wait upon it. 
+d) None
+
+[2] which of the following are CFL's (3rd question)
+L1={wcw:w{a,b}*}
+L2 = {a**Nb**Mc**Md**N:M,N>=0}
+L3 = {wcwR:w{a,b}*}
+L4 = {a**Nb**Nc**N:N>=1}
+
+a) b) c) d) L2,L3,L4
+
+ans D) L1, L2 and L3
+
+[3] the no of nodes in a balance complete binary tree of height h is given by. { given that 1 node = height 0 }
+
+a) h-1
+b) 2h-1
+c) fibonnaci sequence
+d) .....
+
+ans C) . if u remember we solved this type of question in GATE prep.
+
+[4] a question on LFU.
+2 page mem. initially empty. a page ref seq given. which pages mem has after the seq?
+
+and d) 3 and 4
+
+[5] which command will not spawn a process in any unix shell.
+a)cd b)ls c)od d) ...
+
+ans a)cd
+
+[6] which is the most space inefficie
+none. 
+ans. merge
+
+[7] what is the worst case complexity of merging two n element lists
+
+N**2, N-1, 2N-1, NlogN. ans 2N-1. 
+
+[8] how many join conditions r req to join 3 tables
+a)1 b)2 c)3 d)none of the above
+
+ans a)1 not sure
+
+[9] which of the following is not a DML command
+a)INSERT b)DELETE c)DROP d) UPDATE
+ans c)DROP
+
+[10] a subnet has IP address ... i dont rem but it starts with 172. and has subnet mask 255.255.240.0. then broadcast address is 
+(Options i dont remem exactly
+a) starts with 172.  . Is a regualr IP add
+b) starts with 172. ends with 255. 
+c) all 255
+d) ....
+
+[11]
+when a host boots then using which form of ARP it can find that whether another m/c on the network has the same IP addr as its.
+
+a)proxy ARP 
+b)gratuitous ARP
+c)reverse ARP
+d)cant be done using ARP
+
+ans : folks here say its D
+all forms of ARP r given in comer.
+
+[12]
+
+
+rest will try to tell u later today itself.
+
+
+    PROG SKILLS ques. NOT IN ORDER
+
+[1] 
+int i=.., j=...;
+printf("%d",sizeof(i+j));
+
+a)2 b)4 c)... d)compiler dependent
+
+and d)
+
+[2] 
+what is the o/p.
+
+class A
+{public : void f() {printf("A");}};
+class B : public A
+{public : virtual void f() {printf("B");}};
+class C : public B
+{public : void f() {printf("C");}};
+
+main()
+{
+C c;
+A *ap=&c;
+B *bp=&c;
+C *cp=&c;
+ap->f();bp->f();cp->f();
+}
+
+a)ABA b)ABC c)ACC d) none
+
+and c) ACC
+
+
+for next 3 ques [ques no.'s 12-14 (no.'s i doubt)]
+a bubble sort prog is given which sorts in desecding order from BEGINNING TO END.
+A is the array and N is the no. of elements
+
+[3]
+in 1st ques a data set is given and o/p of the prog is asked.
+and b)10,....-2,-8 (just write the desc order of the data set)
+
+[4]
+in 2nd ques no of comparisions in worst case asked
+a)n(n+1)/2
+b)n**2
+c)n(n-1)/2
+d)...
+
+ans c) n(n-1)/2
+
+[5]
+in 3rd ques the swap operations are mangled so that A[i] is assigned the value of A[i] itself and not A[j]. then the o/p of the prog would
+a)change for all values of N
+b) change for all values of A
+c) ...
+d)unchanged for some values of A and N,
+
+ans d) 
+becoz of 2 special cases
+all elements o
+6] 
+a prog is given which prints value of argc and is run as 
+> myprog 100 200 300.
+what is printed?
+
+ans 4
+
+[7]
+a program like
+char c,*p=&c;
+void *vp=p;
+++vp;
+
+the above prog would
+a)... b)... c) not compile d) throw exception when run
+
+ans c)
+
+[8]
+a declaration like
+struct s
+{
+unsigned char a:1;
+unsigned char b:1;
+};
+
+what is size of s?
+
+ans 1 byte.
+
+[9]
+a ques from first 60 ques of C under DOS test by YK.
+
+Manish 
+
+
+Manish Soni
+M Tech (IT) 
+KReSIT, IIT Bombay  
+Room 108, hostel 3 
+
+

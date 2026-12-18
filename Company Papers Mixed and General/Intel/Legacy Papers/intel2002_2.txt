@@ -1,0 +1,139 @@
+From MAILER-DAEMON Fri Sep 27 10:58:39 2002
+Date: 27 Sep 2002 10:58:39 +0530
+From: Mail System Internal Data <MAILER-DAEMON@it.iitb.ac.in>
+Subject: DON'T DELETE THIS MESSAGE -- FOLDER INTERNAL DATA
+X-IMAP: 1033104519 0000000000
+Status: RO
+
+This text is part of the internal format of your mail folder, and is not
+a real message.  It is created automatically by the mail system software.
+If deleted, important folder data will be lost, and it will be re-created
+with the data reset to initial values.
+
+From venkatd@it.iitb.ac.in Wed Sep 18 13:54:27 2002 +0530
+Status: R
+X-Status: 
+X-Keywords:
+MIME-Version: 1.0
+Message-ID: <20020917045859.14245.qmail@webmail23.rediffmail.com>
+From: "Ashvin  Supekar" <ashvinsupekar@rediffmail.com>
+To: soni_manish127@rediffmail.com
+Subject: more details
+Content-type: text/plain;
+	format=flowed
+Content-Disposition: inline
+
+
+Hi manish,
+
+i am sorry to have asked u that when is intel coming to ur 
+campus.
+that was becoz our telnet server had crashed and has become 
+operational only today.
+so i couldnt check the mail u had sent on my iitr address.
+
+nyway here r some more details.
+
+Here anyone above 6.0 CGPA could sit for written. abt 200 people 
+did.
+
+All questions r objective type.
+There is NO NEGATIVE MARKING.
+CGPA is not the criteria for shrtlisting after written. 1-2 guys 
+had b/w 6-6.5.
+
+some more questions
+
+   SYS CONCEPTS
+
+[1] average cache access time is 20 ns with cache and 110 ns w/o 
+cache.
+If it takes 10 ns to access the cache what is the hit ratio.
+
+ans 90%.
+
+[2] 8085 is
+a)RISC only
+b)CISC only
+c)both RISC and CISC
+d)none of the above
+
+[3]which of the following instructions is required to implement 
+critical section
+a)SWAP mem,mem
+b)MOVE reg,reg
+c)SWAP reg,mem
+d)none of the above
+
+ans. i think it is b)MOVE reg, reg
+
+[4]turnaround time, throughput and .... are the criteria for 
+performance evaluation in
+a)batch systems only
+b)both batch & interactive
+c)interactive systems only
+d)none of the above
+[ options not in order ]
+
+[5]what is true abt thrashing
+a)CPU spends more time in context switching than exectuion.
+b)....
+c)throughput decreases and degree of multiprogramming increases
+d)both a & c
+
+and d)both a & c
+
+      PROG SKILLS
+
+[1] what does the declaration int*(*(*x())[])() mean
+i rem that the answer i wrote was x is function returning a 
+pointer to an array of pointers to functions which return an 
+integer pointer.
+(not sure abt the parentheses).
+
+[2]once again a complicated dec. decl is given and u have to 
+choose the option. its like an array of pointers to functions 
+which return pointers to characters. i rem that i chose d) 
+option.
+
+
+something more abt interview.
+
+My interview lasted 30 minutes.
+
+        On project
+how did u convince ur prof abt the idea of ur project.
+tech details abt ur project .
+everything i said was judged from the point of team work etc.
+like if u say that u worked in a team then what is the advantage 
+of working in a team.
+how did u divide the work in a team.
+did u get deadlines or u set deadlines for urself.
+how did u handle conflicts.
+what will u do if ur boss is wrong and u r right.
+what will u do if u r given a project on mainframe. i.e. what will 
+u do if u dont get to work on the area of ur choice.
+
+how do u test ur software.
+what sort of technical articles/magazines do u read. (i told that 
+i visit websites).
+what is ur favorite subject.
+question on SQL. what r the two classes of commands in SQL. (DDL 
+and DML).
+
+other guys were asked on similar theme albeit somewhat more or 
+less technical.
+can constructors be overloaded.
+what is subnetting.
+
+out of the 14 guys the last ones were sent out in 10-15 minutes. 
+it means they r giving importance to the position in the written 
+test.
+
+once again best wishes.
+Enjoy urself in Indore and eat on my behalf also :->.
+
+Ashvin
+
+
+

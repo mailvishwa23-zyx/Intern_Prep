@@ -1,0 +1,53 @@
+•	There were 10 ques for aptitude & 16 ques for technical. Both has to be completed in 1hr.
+•	These are the 11 questions from them; I combined few ques and others I don’t remember. If anybody remembers others pls include the same.
+
+1.	what is FIFO ? where it is used?
+2.	what is set-up and hold time?
+3.	the +ive triggered FFs are connected in series and if the maximum frequency that can operate this circuit is Fmax. 
+      Now assume other circuit that has +ive trigger FF followed by –ive trigger FF than what would be maximum frequency in terms of the Fmax that the circuit can work?
+4.	layout of gates were shown and u have to identify the gates (NAND & NOR gates)
+5.	make a JK FF using a mux(4:1) and a FF.
+6.	the waveform of clk, i/p and o/p were shown and u have to make a seqential circuit that should satisfy the required 
+      waveform.
+7.	resistor is connected in series with capacitor and the input is dc voltage. Draw the waveform across the capacitor 
+       and resistor.
+8.	two FFs, one is –ive triggered and other is +ive triggered are connected in parallel. The 2 i/p NAND gate is has the 
+       i/ps from the q_out of both the FFs and the output of the NAND gate is connected with the I/p of both FFs . 
+       Find the frequency of the output of the NAND gate w.r.t clk.
+
+
+•	In the interview the questions that they asked from me are,( which I remember ). Any one if remember there question pls write it:
+
+1.	draw the circuit for inverter. How does it work. 
+2.	if the pmos and nmos is changed in the inveretr, how does it behave.
+3.	design flow for ASICs and FPGA.
+4.	what are the difference between the ASICs and FPGA?
+5.	where do u use ASIC and where u use FPGA?
+6.	what is floorplanning?
+7.	what do u mean by technology file used in the synthesis or optimization for the circuit (netlist)? 
+      What is the difference in the technology files used for the ASICs and FPGAs based designing?
+8.	using a FF and gates. Make a memory (i.e include RD, WR etc.)
+9.	if the setup & hold time gets violated than what u ‘ll do to remove it?
+10.	what is clock skew? How u ‘ll minimize it? 
+11.	what is clock tree? How it looks like? Concept behind that.
+12.	what about the Vdd and Gnd lines ? does one Vdd and Gnd pins will be sufficient for the chip.
+	 What will be the effect of using single Vdd and Gnd pins in the chip?
+13.	what is voltage refernce circuit? What is bandgap? How does it work?
+14.	what is FIFO? How does it work? Draw the circuit of FIFO of 1-bit and 4memory location deep?
+	 What would happen if memory is full and again u try to write in FIFO? What u ‘ll do to overcome this problem? Which one would be more easier to implement :- either dropping the packet, when the FIFO is full or pushing the data of FIFO every time. And why ?
+
+9. given, A exor B = C. Prove that: a) A exor B exor C
+= 0,  b) B exor C = A;
+
+10. Describe Scan method? (Boundary scan etc.)
+
+11. A CMOS circuit has given with only PDN (pull down
+network), you have to find the logic equation and PUN
+(pull up network) for the same.
+
+12. Two questions has Y = f(A,B,C). Solve for the
+minimum No. of gates. (I don't remember those
+equations)
+
+
+

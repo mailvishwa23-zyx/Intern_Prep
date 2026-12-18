@@ -1,0 +1,548 @@
+http://placement.freshersworld.com/intel-question-papers-and-answers/331400004408
+
+================================================================================================================================
+INTEL Aptitude Questions
+
+1. If A/B = 3/5,then 15A = ?
+Ans : 9B
+
+2. Each side of a rectangle is increased by 100% .By what percentage does the area increase?
+
+Ans : 300%
+
+3. Perimeter of the back wheel = 9 feet, front wheel = 7 feet on a certain distance, the front wheel gets 10 revolutions more than the back wheel .What is the distance? 
+Ans : 315 feet
+
+4. Perimeter of front wheel =30, back wheel = 20. If front wheel revolves 240 times. How many revolutions will the back wheel take?
+Ans: 360 times
+
+5. 20% of a 6 litre solution and 60% of 4 litre solution are mixed. What percentage of the mixture of solution
+Ans: 36%
+
+6.City A's population is 68000, decreasing at a rate of 80 people per year. City B having population 42000 is increasing at a rate of 120 people per year. In how many years both the cities will have same population?
+Ans: 130 years
+
+7.Two cars are 15 kms apart. One is turning at a speed of 50kmph and the other at 40kmph . How much time will it take for the two cars to meet?
+Ans: 3/2 hours
+
+8. A person wants to buy 3 paise and 5 paise stamps costing exactly one rupee. If he buys which of the following number of stamps he won't able to buy 3 paise stamps. Ans: 9
+
+9.There are 12 boys and 15 girls, How many different dancing groups can be formed with 2 boys and 3 girls.
+
+10. Which of the following fractions is less than 1/3
+(a) 22/62 
+(b) 15/46 
+(c) 2/3 
+(d) 1
+Ans: b
+
+11. Can you determine what comes next in the following series of animals?
+Fawn, Bear, Lion, Mole, __?
+
+12. There is a large fresh water reservoir that has two distinct drainage systems - small pipe and large pipe.Six large pipes can drain the reservoir completely in exactly 12 hours while six small pipes will take 18 hours to drain the reservoir.Can you calculate the time that will be taken by 6 large pipes and 6 small pipes together to drain the reservoir?
+
+13. Can you find out the angle between the minute hand and the hour hand at 3:15 on an analog clock?
+
+Questions were
+
+projects, general digital logic verilog
+
+basic concepts of digital communications
+
+difference between test bench and design files etc..,
+================================================================================================================================
+================================================================================================================================
+  INTEL Exam Paper
+
+Intel General aptitude questions ,system concepts questions with answers
+
+Section I - General Aptitude
+
+1. Four persons picking balls. Peter one more than paul. Pam one more than pat.
+Peter + Paul +Pam + Pat = 60;
+Peter + Paul = Pam + Pat + 10.
+How much Peter pick?
+Ans: 18
+
+2. Semi-circle of Radius 12cm. Can a Rectangle of 12cm length & 6cm width be fit in the semi-circle?
+
+3. Two series Questions? 
+a. 11
+b. 12
+c. 14
+d. 17
+e. 21 (ans)
+
+4. Complete: 5, 25, 61,113, 181, 265 ( iIm not sure about the exact numbers in 4th qn.)
+
+5. To join 3 tables how many joints are required?
+
+6. Wolf is called as flow, 8256 is called as?
+
+7. 64, 54, 42, 31, 20 find the odd man out?
+
+8. Seven members are there in a meeting. Each should handshake only once with all others. Find the total number of handshakes?
+
+9. if 3 monkeys take 7 minutes to eat 3 bananas, what time will 10 monkeys take to eat 10 bananas? ans: 7 minutes.
+
+10.what time is it now? the no. of minutes from midnight to now is 9 times the no. of minutes from now to noon . i think 10.53 am or 10.47 am (juzcheck)
+
+Section II -  System Concepts 
+
+Questions from paging were asked..
+
+1. 8085 architecture:
+
+2. Memory space depends on
+
+3. Which is context free language?
+
+4. Hit ratio calculation in OS?
+
+5. 2 frames
+
+6. what are the two pages in the frames when replacement method is used?
+
+7. What is Zombie Process?
+
+Section III - Programming
+
+Questions on loops in C, Data structures and RDBMS were asked.
+
+1. which is better? 1st or 2nd or 3rd normal form or Boyce codd normal form?
+
+2. which is not a command in sql? drop, delete, create, insert.?
+
+3. Class A
+{
+fn to print âAâ;
+}
+Class B {virtual fn to print âBâ }
+Class C {fn to print âCâ}
+
+a ptr object is created for class C, what will be printed? just check out that virtual fns concept in C++
+
+4. Efficiency of sorting bubble, merge & memory efficiency for both best & worst case?
+
+5. Which is memory inefficient? Quick, merge, bubble.
+
+6. Worst case for merge sorting? n log n, n2, n-1
+
+7. which is correct or which will swap nos.. I think this is the qns..one of the choices were.:
+a^=b^=a^=b (in C)
+
+8. i= 20;
+j= 50;
+printf(â%dâ, sizeof(i+j));
+
+9. which takes less time to execute.? ordinary functions or recursive funs.I think its recursive since stack winding and unwinding is there.
+
+10.how much memory will be allocated to this union:
+union a
+{
+char b;
+int no:2; (bit field)
+}
+
+11. what is the argc value?
+C:\ sample.exe val1 val2 val3
+ans: 4
+
+12. one qn about ptr to funciton :
+how will a ptr to a ptr to a fun will be declared
+void *(*ptr[]));
+void *ptr[];
+void (**ptr[]);
+================================================================================================================================
+================================================================================================================================
+
+intel questions in interview technical,hr aptitude questions asked in different placement drives conducted in previous years 
+
+ 
+
+intel Interview Details 
+
+All interviewers are very friendly.
+They ask mainly based on your field of interest written in your CV. So be sure about it.
+
+In 1st round, they asked to me to 
+
+1) design asynchronous mod-10 counter.
+2) working of transistor based NOR gate and inverter for any input combination.
+3)Write an assembly program of accumulative addition of 10 numbers stored in stack i.e. from 0x00 to 0x10 ,add them to a contant number.then store it in accumulator reg.
+4)What is linker list in C ?
+
+In 2nd round, one inteviewer  asked me 
+about Cache.
+Define Cache.
+Why Cache in faster ?
+Where it is located in chip? 
+Give difference bet. SRAM and Cache.
+
+1) Next he ask me about MOS,How to reduce bn/bp ratio practically? what is effect on DC characteristic ?
+
+2) Explain Product life cycle(PLC).
+
+3) Explain STA(Static Timing Analysis) with example.
+
+4) Design 128:1 mux from 4:1 mux,how many MUX and selection lines are required ?
+
+5) Tell me Why should i hire u ?Atlast, he told me to ask some question if I want.
+
+In 3rd round, HR person asked me about two waveforms, so i had to identify them. Next he two me about two situation & ask me how do you tackle them ?
+
+In 4th round, two guys took my interview. It was the final panel, that I had to face. It was longest and difficult among all other rounds.
+They quickly threw questions on me one by one. There are lots of questions, but I can recall few of them.
+
+1) 1st is identify one mux based circuit, identify layout, what is total W/L ratio of layout in parallel.
+
+2) Explain set up & hold time violation in sequential & combinational ckt. Also same in single & double edge triggered flip-flop .
+
+3) One non-technical problem to check your honesty.
+
+4) Tell me something about your project that u had done in B.E & M.tech.Which problems did u face during M.Tech projects,how do u overcome it. What are limitations of your projects ? Which tools did you use ?
+
+5) What is your weakness. how do u overcome. Will you want to learn any scripting language in future ? Next, they show me one simulation command file to identify it.
+
+6) Give different suggestions to speed up invertor. --Wish u best luck ...u may be inside intel (intel inside).
+
+Be confident about resume
+================================================================================================================================
+================================================================================================================================
+
+
+INTEL Sample Paper
+
+Hi, This is Intel/SSS paper at IISc . They given 34 ( I think ) questions and 1hr time . U can easily complete those questions within 45 min. Don't be hurry. Quesions are tricky. Think and answer those. Here I am writing questions what i remembered. Some questions carry 2 marks. 
+
+1. main()
+{
+if(a=b=0)
+printf("Hello");
+else
+printf("World");
+}
+what is o/p of above program ?
+
+2. quick sort time complexity is better than merge sort complexity in one case ?. what is that case ?
+
+3. A queastion on signal catch. Given set of signals , which are u cannot catch ?
+answer is SIGSTP,SIGKILL
+
+4. what is critical section ?
+ans is the code where shared resources is accesed.
+
+5. if (cond1)
+f()
+else
+if ( cond2)
+g()
+if cond1 is true 25 % and cond2 is true 75 % . If above program executes 10000 times how many times f() and g() exectes ?.
+ans is f() is 2500 and g is around 5600 ( please check this)
+
+6. sample code is given ( which is nothing but bubble sort )
+and he asked 3 questions on this with some data set .
+hint ( to get ans) : please check if condition properly and write down answer
+
+7.qustion on broadcasting addr .he is given question to get easily confusion
+.ans to that is 255.255.255.255
+
+8. one question in C++ public,private inheritance .
+class A
+{
+private : f()
+}
+class B
+{ public : f()
+}
+class c: public A,B
+{
+g() { f()}
+}
+which f() is invoked ?.
+ans is class B f().
+
+9.one question on ARP .
+On reboot which one is check whether is IP adddr is duplicated or not ?
+( question is something like this )
+ans is grattitu ARP
+
+10 . A question on virtual function.
+
+class A
+{
+public :
+sum() { print ( "A");
+}
+
+class B
+{
+public :
+virtual sum() { print ( "B");
+}
+class c : public A,B
+{
+public :
+sum() { print ( "C");
+}
+main()
+{
+A *a;
+B *b;
+C c;
+a=&c
+a->sum;
+b=&c;
+b->sum;
+c.sum();
+}
+ans : ACC
+
+11. One probelm is given on LFU page replacement policy .( 2 frames sizes memory and given page references . At the end what are pages in main page table ?.)
+ans is 14
+
+12 . One question on implementing Hardware Synchronization.
+( ans is swap)
+
+13. One question on semaphores.
+
+14. one question on Regular expression
+
+15. Given set of languages and queastion is find out CFG in those.
+
+16. Productions are given in terms of S A B and string is also given aaaaa and he asked production sequence .
+
+17 . which of the following doesnpt creat process .
+( four commands are given ls , od ..)
+please find answer
+
+================================================================================================================================
+================================================================================================================================
+
+
+INTEL Written Test Questions
+
+ 
+
+Intel Latest  Questions and Answers 
+
+ 
+
+1.  The microcomputer, Intel MCS-80 is based on the widely used Intel.
+
+A. 8080 microprocessor
+B. 8085 microprocessor
+C. 8086 microprocessor
+D. 8082 microprocessor
+
+Answer :  A
+
+ 
+
+2. If a and b are positive integers and (a-b)/3.5 = 4/7, then 
+
+A. b < a
+B. b > a
+C. b = a
+D. b >= a
+
+Answer : A
+
+
+3. In a microprocessor the clock signal is
+
+A. Is always generated internally
+B. Is always supplied externally
+C. May be generated internally or supplied externally
+D. Is mostly supplied externally
+
+Answer: C
+
+
+4. What is the selling price of a car if the cost of the car is Rs.60 and a profit of 10% over selling price is earned?
+
+A.  Rs 68
+B.  Rs 67
+C.  Rs 69
+D.  Rs 66
+
+Answer : D 
+
+ 
+
+5. Which of the following identifiers is invalid in Pascal?
+
+A. BETA
+B. MAX 40
+C. 2ND
+D. A MAX
+
+Answer :  C
+
+   
+6. Computers 'Basic input output system' is generally stored in RAM chips.
+
+A. True    
+
+B. False
+
+Answer : A
+
+ 
+
+7. There are 5 red shoes, 4 green shoes. If one draw randomly a shoe what is the probability of getting a red shoe is?
+
+A.  5C1/ 4C1
+B.  4C1/ 9C1
+C.  5C1/ 9C1
+D.  9C1/ 5C1
+
+Answer : C
+
+ 
+
+8. In 8085
+
+A. The upper 8 address bits appear on address bus and lower 8 bits on address data bus
+B. The lower 8 address bits appear on address bus and the upper 8 address bits appear on address          data bus
+C. Either upper or lower 8 address bits may appear at address bus
+D. Either upper or lower 8 address bits may appear at address data bus
+
+Answer :  A
+
+
+9. The stack is a data storage area in RAM used by certain microprocessor operations.
+
+A. True    
+B.  False
+
+Answer : A
+
+
+10. A company contracts to paint 3 houses. Mr.Brown can paint a house in 6 days while Mr.Black would take 8 days and Mr.Blue 12 days. After 8 days Mr.Brown goes on vacation and Mr. Black begins to work for a period of 6 days. How many days will it take Mr.Blue to complete the contract?
+
+A.  7
+B.  8
+C.  11
+D.  12
+
+Answer : C
+
+ 
+
+11. Which of the following is true?
+
+A. Intel 8080 was the ancestor of Intel 8085
+B. Intel 8080 was the ancestor of Intel Z 80
+C. Intel 8080 was the ancestor of both Intel 8085 and Z 80
+D. Intel 8085 was the ancestor of Intel 8085
+
+Answer :  C
+
+ 
+
+12. 2 hours after a freight train leaves Delhi a passenger train leaves the same station travelling in the same direction at an average speed of 16 km/hr. After travelling 4 hrs the passenger train overtakes the freight train. The average speed of the freight train was?
+
+A.  30
+B.  40
+C.  58
+D.  60
+
+Answer : B
+
+ 
+
+13. When was the first 8-bit microprocessor introduced?
+
+A. 1969    
+B. 1974    
+C. 1979    
+D. 1985
+
+Answer :  B
+
+ 
+
+14. In june a baseball team that played 60 games had won 30% of its game played. After a phenomenal winning streak this team raised its average to 50% .How many games must the team have won in a row to attain this average?
+
+A. 12
+B. 20
+C. 24
+D. 30
+
+Answer : C
+
+
+15. Which is a machine-oriented high-level language for the GEC 4080 series machines.
+
+A. LOGO
+B. SNOBOL
+C. Babbage
+D. ALGOL
+
+Answer :  C
+
+
+16. If 9x-3y=12 and 3x-5y=7 then 6x-2y = ?
+
+A.  -5
+B.   4
+C.   2
+D.   8
+
+Answer : D
+
+
+17. A program that is employed in the development, repair or enhancement of other programs is known as
+
+A. System software
+B. Software tool
+C. Applications program
+D. Utility program
+
+Answer : B
+
+ 
+
+18. The price of a product is reduced by 30% . By what percentage should it be increased to make it 100% ?
+
+A. 42.857% 
+B. 43%
+C. 45%
+D. 41%
+
+Answer : A
+
+ 
+
+19.  A program component that allows structuring of a program in an unusual way is known as
+
+A.  Correlation
+B.  Coroutine
+C.  Diagonalization
+D.  Quene
+Answer : B
+
+ 
+
+20. The radian of a number system
+
+A. Is variable
+B. Has nothing to do with digit position value
+C. Equals the number of its distinct counting digits
+D. Is always an even number
+Answer :  C
+
+================================================================================================================================
+================================================================================================================================
+================================================================================================================================
+================================================================================================================================
+================================================================================================================================
+================================================================================================================================
+================================================================================================================================
+================================================================================================================================
+================================================================================================================================
+================================================================================================================================
+================================================================================================================================
+================================================================================================================================
+================================================================================================================================

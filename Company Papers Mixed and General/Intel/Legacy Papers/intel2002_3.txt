@@ -1,0 +1,155 @@
+hi mava,
+  Intel short listed 14 from our college,and finally 3 have been selected,
+
+Aptitude     (10 questions)
+-----------
+1.next number in series
+  5,25,61,113,181,.....
+
+ans:265
+
+2>question on Avg speed
+ans:100(sure)
+
+
+3)question on peppers like peter,pam,pat,paul........
+
+
+ans)18(sure)
+
+
+4)next number in series
+1,2,4,7,......
+ans:11
+
+5)if "FLOW" is "WOLF"  then "8356".....
+  ans:reverse it
+
+6)which number false in the series
+
+64,54,42,31,20
+
+ans:54
+
+7)one question on odd man out
+
+ans:c(Hexagone)
+
+8)question regarding time
+
+ans:10:48 a.m
+
+9)A semi circle of radius 12,a rectangle of width 12 and length 6, 
+  "the rectange can not be fitted in the semi circle",Is this statement 
+   true or false
+
+ans:False
+
+
+10)
+
+
+
+
+System concepts  AND  c,c++ programming (20+20)
+-------------------
+
+1)what is ZOMBIE PROCESS?
+
+2)question on Argv,Argc?
+Ans)4
+
+3)Question on Least frequently used page replacement algo method,
+he given some data
+
+ans)3,4 pages
+
+4) 8085 is a
+a)cisc
+b)risc
+c)both
+d)neither
+ans:a(check it)
+
+5)which will not spawn a process in following unix command
+
+a)cd
+b)ls
+c)od
+d)du
+
+6-8 questions on bubble sort following code given 3 questions on it
+for(i=0;i<=n-1;i++)
+for(j=i+1;j<n;j++)
+if(A[i]<A[j]
+{
+swap(a[i],a[j]);
+}
+and some data given
+ 
+6)
+ans)descending order
+7)
+ans)n*(n-1)/2
+8)
+ans)d(unchange for some values of A and N)
+
+
+9)one question on segkill,segsegv,..................
+
+
+10)question factorial
+ans:120
+
+11)question on critical section
+a)swap(reg,reg)
+b)move(reg,reg)
+c)swap(reg,mem)
+d)none of the above
+
+12)question on virtual function a program given
+ans) d(none of the above)
+
+13)
+main()
+{
+int ab=pqr(100*2)==10;
+print("%d",ab)
+}
+
+pqr(int a)
+{
+return('a');
+}
+
+ans:0
+
+14)thrashing is
+a)more time in paging than execution
+b).........
+c)cpu utilization decreses with in increse of multi programming
+d)both a & c
+
+ans)d
+
+15)char (*(*(*x())[])()  how u read it
+
+
+16) another question same as above but he given sentense and we have to write expression
+
+
+17)which of the following have less restrictions on database structrure?
+ans)1stnf
+same question given two times.
+
+18)number of nodes in balanced binary tree of height H?
+ans: c(fibonacci series)
+
+19)number of comparisions in merging two sorted lists by using merge sort?
+ans)2n-1
+
+20)address of memory depends on?
+ans)number of address lines
+
+
+and i didn't remember remaining questions.
