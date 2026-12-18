@@ -1,0 +1,7 @@
+2)Digital/Company[[:space:]]Papers/Mentor[[:space:]]Graphics/Mentor.pdf filter=lfs diff=lfs merge=lfs -text
+2)Digital/Company[[:space:]]Papers/Mentor[[:space:]]Graphics/NITR_24_Done.pdf filter=lfs diff=lfs merge=lfs -text
+2)Digital/Company[[:space:]]Papers/Texas[[:space:]]Instruments[[:space:]]Digital/TI[[:space:]]Official[[:space:]]Prep[[:space:]]Digital/Digital[[:space:]]preparation[[:space:]]tips[[:space:]]&[[:space:]]problem[[:space:]]solving.mp4 filter=lfs diff=lfs merge=lfs -text
+2)Digital/Practice[[:space:]]GATE[[:space:]]and[[:space:]]IPMP/GATE[[:space:]]Digital[[:space:]]Electronics[[:space:]]Notes.pdf filter=lfs diff=lfs merge=lfs -text
+Common[[:space:]]IPMP[[:space:]]GATE[[:space:]]and[[:space:]]Aptitude/PrepFusion_Campus_to_Core_Notes.pdf filter=lfs diff=lfs merge=lfs -text
+Common[[:space:]]IPMP[[:space:]]GATE[[:space:]]and[[:space:]]Aptitude/Aptitude/Arun[[:space:]]Sharma[[:space:]]-[[:space:]]Quantitative[[:space:]]Aptitude[[:space:]]For[[:space:]]CAT(4th[[:space:]]edition).pdf filter=lfs diff=lfs merge=lfs -text
+Company[[:space:]]Papers[[:space:]]Mixed[[:space:]]and[[:space:]]General/Qualcomm/Qualcomm_NITR_24_Done.pdf filter=lfs diff=lfs merge=lfs -text
