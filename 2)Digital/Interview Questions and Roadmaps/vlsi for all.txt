@@ -1,0 +1,58 @@
+Moore-has extra state(more hardware), no glitches
+Mealy-
+
+are glitches possible in sequential ckts
+
+which is faster-latch or flip flop
+
+application of flip flops
+
+sync and async 'ckts'?-faster?
+
+d flip flop using mux
+
+design edge triggered using level triggered
+
+comb ckt faster since seq ckt depends on clk
+
+can latch be triggered by edge?
+
+can same clk be given to latch and flip flop
+
+how clk be given to ff
+
+defn of clk
+
+nand better than nor (flow of electrons high in nand)
+
+can setup time and hold time be negative-WhatsApp video
+
+applications of sync counters
+
+concept of latch up(cmos)
+
+if d ff and d latch giving same o/p, use of using d latch-gives cont output which is not useful in memories? (delay)
+
+more power?comb or seq?
+
+sizing of transistors
+
+define gate
+
+latch-cross coupled of logic gates, memory bit
+
+no. of inputs to latch-depends upon latch
+
+sync and async latch-exist? gated latch
+
+nand flash
+
+dac adc
+
+why semiconductor and what is semiconductor
+
+tranformer, what is 3 phase, what we get in home(1 phase...?)
+
+float x=2.5 - how is it stored in memory
+
+electrical basics
