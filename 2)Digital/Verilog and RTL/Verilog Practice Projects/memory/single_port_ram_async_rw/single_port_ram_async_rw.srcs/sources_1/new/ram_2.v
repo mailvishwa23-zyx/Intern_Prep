@@ -1,0 +1,34 @@
+`timescale 1ns / 1ps
+//////////////////////////////////////////////////////////////////////////////////
+// Company: 
+// Engineer: 
+// 
+// Create Date: 29.09.2025 08:42:05
+// Design Name: 
+// Module Name: ram_2
+// Project Name: 
+// Target Devices: 
+// Tool Versions: 
+// Description: 
+// 
+// Dependencies: 
+// 
+// Revision:
+// Revision 0.01 - File Created
+// Additional Comments:
+// 
+//////////////////////////////////////////////////////////////////////////////////
+
+
+module ram_2(addr,data,cs,rd,wr);
+inout [7:0] data;
+input[9:0] addr;
+input cs,rd,wr;
+reg [7:0] mem [1023:0]; reg[7:0] d_out;
+assign data=(cs && rd)?d_out:8'bz;
+always@(*)
+begin
+if(cs&&rd&&!wr) d_out=mem[addr];
+if(cs&&!rd&&wr) mem[addr]=data;
+end
+endmodule
