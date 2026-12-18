@@ -1,0 +1,76 @@
+
+----------------------------------------------------ti-technical--------------------------------------------------------
+
+For a CMOS inverter, the transition slope of Vout vs Vin DC characteristics can be increased (steeper transition) by:
+
+a.	Increasing W/L of PMOS transistor 
+b.	Increasing W/L of NMOS transistor 
+c.	Increasing W/L of both transistors by the same factor
+d.	Decreasing W/L of both transistor by the same factor
+
+
+
+
+State which of the following gate combinations does not form a universal logic set:
+kkk.	2-input AND + 2-input OR
+lll.	2-to-1 multiplexer
+mmm.	2-input XOR + inverter
+nnn.	3-input NAND
+
+
+
+
+In a given CPU-memory sub-system, all accesses to the memory take two cycles. Accesses to memories in two consecutive cycles can therefore result in incorrect data transfer. Which of the following access mechanisms guarantees correct data transfer?
+eeee.	A read operation followed by a write operation in the next cycle.
+ffff.	A write operation followed by a read operation in the next cycle.
+gggg.	A NOP between every successive reads & writes
+hhhh.	None of the above
+
+
+
+
+The maximum number of unique Boolean functions F(A,B), realizable for a two input (A,B) and single output (Z) circuit is:
+mmmm.	2
+nnnn.	6
+oooo.	8
+pppp.	None of the above
+
+
+----------------------------------------------------ti 19-10-07--------------------------------------------------------
+
+
+Three friends A, B, and C have to decide whether or not to go for a movie. If B votes for the movie, then
+they will all go. If B votes against going, the friends will go only if both A and C vote for going. Which of the
+following is an optimized logic circuit that will help the friends making the decision?
+(a) B + B'AC
+(b) (B' (B + A' + C'))'
+(c) B' (A' + C')
+(d) None of the above
+
+
+
+
+When integrated circuits are manufactured in a foundry, there is a 0.1% chance that a circuit is actually
+defective. When circuits are tested, there is a 0.5% chance that a defective circuit is wrongly classified as a good
+circuit and 99.5% chance that it is correctly classified as defective. A circuit is sold to the customer only when
+it is believed to be defect-free. Assume that 1 million devices are manufactured, tested, and the circuits that are
+believed to be good are sold. How many ICs can we expect to be returned from the customer as defective
+parts?
+a.995
+b. 1000
+c. Approximately 100
+d. None of the above
+
+
+
+
+
+
+5.	How many zeros are there in 20! , 40! , 50!
+
+7.	What is race condition in a shift register and what condition must be satisfied to avoid it?
+
+9.	How many lines are needed to join n points (with and without overlap of lines)?
+
+
+

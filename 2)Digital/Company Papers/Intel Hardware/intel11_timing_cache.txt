@@ -1,0 +1,7 @@
+Vishal (Interview questions):
+1. Why is it that decreasing the frequency of operation solves Setup Time fault but not Hold Time fault.
+2. Suppose a microprocessor is accessing a very sequential instruction stream. Sequential meaning there is no branch and no looping. Will an Instruction cache improve the performance? Which category of miss (compulsory, capacity or conflict) is occurring.
+3. Is cache coherency only an issue with multiprocessors? How is cache coherency handled in bus based and scalable multiprocessors?
+4. Design a FIFO memory. What are the conditions for FIFO full and FIFO empty? How will you implement the conditions in Hardware.
+
+
