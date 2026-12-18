@@ -1,0 +1,15 @@
+1. What is meant by code reuse.
+
+2. Adv of pointers and disadvantages.
+
+3. Diff b/n java nad c++
+
+4. How do u choose a p.l for an application
+
+5. how size will be allocated to a class. Suppose if there r no variables then how much mempry allocated to the  class.
+
+6. What is the diff b/n inline and macro
+
+7. int k=0; *k...
+
+8.
