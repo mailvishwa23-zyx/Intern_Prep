@@ -1,0 +1,48 @@
+Must watch to build up intuitions and to get command in Analog electronics
+
+1. Razavi electronics 1 and 2
+https://www.youtube.com/results?search_query=razavi+electronics+1
+https://www.youtube.com/playlist?list=PLO4mxQzfcml_56XSGcA8ULOv7qEtZd0Hy
+
+2. Chembiyan t 
+channel link - https://www.youtube.com/@chembiyant456
+
+You should never think of skipping this 
+https://www.youtube.com/playlist?list=PL6qRG5-NfbLvagdQOwShX9FMrzb5hSvrq
+https://www.youtube.com/playlist?list=PL6qRG5-NfbLslxORpYmhkS2YPIKoIm-6v
+
+if you finished watching the above , then try completing these too 
+https://www.youtube.com/playlist?list=PL6qRG5-NfbLvCFCeCDwLWrIoeOrQxP9ZE
+https://www.youtube.com/playlist?list=PL6qRG5-NfbLuocGRiwQ9xB6kNHoOaJaCL
+
+3. Himanshu agarwal - If you want to ace TI analog , then this playlist is must as most of the TI interview and OT questions will be from here
+https://www.youtube.com/@HimanshuAgarwal_/playlists
+
+This is the most important playlist , solve all the questions from here 
+https://www.youtube.com/playlist?list=PLIwAonW-w1Ru7k2ux-_IoqDUSMXHWFuda
+
+
+For a command over circuit theory , watch this. Cover the whole playlist and try to understand all concepts thoroughly (escpecially the concepts covered from video 98) rather than remembering formulas and stuff 
+https://www.youtube.com/playlist?list=PLa4KQhDlGd7QCTX3gTz0LyoL93jVjtaMe
+
+
+To master Digital Electronics
+
+since digital has less theory , you can cover them easily. But to get command in digital , you need to solve a variety of problems and gain experience.
+
+Cover basic theory from here
+https://www.youtube.com/playlist?list=PLBlnK6fEyqRjMH3mWf6kwqiTbT798eAOm
+
+
+study and solve questions from either morris mano or Floyd.(must)
+
+Complete all questions of digiQ's(SO SO IMPORTANT )
+https://drive.google.com/file/d/1IOwmWX53oFrfvUDkitVGKrRXtnRwN7Rc/view?usp=drive_link
+
+
+
+
+
+
+
+https://drive.google.com/drive/u/0/folders/1EYE4SaTF3edNpLUXdyxSPZv9naXY-ODO
